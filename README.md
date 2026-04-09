@@ -65,7 +65,7 @@
 * Payment method analysis reveals that electronic check users have higher churn, while credit card and bank transfer users show better retention.
 * Retained customers contribute more revenue due to longer tenure.
 
-![Dashboard}(CRCA-Dashboard.png)
+![Dashboard](CRCA-Dashboard.png)
 
 ## 🔍 Key Insights
 
